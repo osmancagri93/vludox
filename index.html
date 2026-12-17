@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Vludox is the mobile game publishing brand of Varol Company. Discover Vludox and access player support, privacy information and legal resources.">
+  <meta name="theme-color" content="#101a32">
+  <title>Vludox | Mobile Games</title>
+  <style>
+    :root{color-scheme:light;--ink:#172033;--muted:#647084;--line:#e5e9f0;--surface:#fff;--page:#f5f7fb;--accent:#315efb;--soft:#eef2ff;--navy:#101a32}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--page);color:var(--ink);font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:var(--accent);text-decoration:none}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #7697ff;outline-offset:4px}svg{display:block}h1,h2,h3,p{margin:0}h2{font-size:clamp(23px,3.5vw,30px);line-height:1.25;letter-spacing:-.025em}h3{font-size:18px;line-height:1.4}section[id]{scroll-margin-top:24px}.wrap{max-width:1000px;margin:auto;padding-inline:20px}
+    .top{background:var(--navy);color:#fff;overflow:hidden;position:relative}.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid #ffffff20}.brand{font-size:16px;font-weight:800;letter-spacing:.38em;color:#b9c7ff;white-space:nowrap}.nav-right,.nav-links,.languages{display:flex;align-items:center;gap:20px}.nav-links a{color:#d3daf0;font-size:14px;font-weight:600}.nav-links a:hover{color:#fff}.languages{gap:3px;border:1px solid #ffffff30;padding:3px;border-radius:9px}.languages button{background:transparent;color:#c0cbe5;border:0;padding:4px 8px;border-radius:6px;font-size:12px;font-weight:700}.languages button[aria-pressed=true]{color:#101a32;background:#e9edff}.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.75fr);align-items:center;gap:32px;padding-block:58px 64px}.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.12em;font-weight:800;text-transform:uppercase;color:#b9c7ff}.eyebrow:before{content:"";width:8px;height:8px;background:#8aa4ff;border-radius:50%}.hero h1{font-size:clamp(38px,5.7vw,62px);line-height:1.06;letter-spacing:-.045em;margin:14px 0 18px;max-width:610px}.hero p{color:#c4ccdc;max-width:550px;font-size:17px}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid transparent;border-radius:10px;padding:11px 18px;font-size:14px;font-weight:750;min-height:46px}.primary{background:var(--accent);color:white}.primary:hover{background:#254bd6}.secondary{border-color:#ffffff40;color:white}.secondary:hover{background:#ffffff12}.hero-art{position:relative;min-height:224px;display:grid;place-items:center;isolation:isolate}.hero-art:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#315efb35 0%,transparent 70%);z-index:-1}.hero-art svg{width:100%;max-width:340px;height:auto}
+    main.wrap{padding-block:30px 48px}.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,4vw,32px);box-shadow:0 8px 30px rgba(20,35,70,.045)}.section-label{font-size:12px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}.section-head{margin-bottom:20px}.section-head p{color:var(--muted);margin-top:7px;max-width:670px}.games-panel{display:flex;align-items:center;gap:18px;background:#f8faff;border:1px solid var(--line);border-radius:12px;padding:20px}.icon{width:44px;height:44px;flex:0 0 44px;display:grid;place-items:center;border-radius:12px;background:var(--soft);color:var(--accent)}.icon svg{width:23px;height:23px}.games-panel p{color:var(--muted);font-size:14px;margin-top:4px}.resource-section{margin-top:32px}.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.resource{display:flex;align-items:flex-start;gap:14px;position:relative;color:var(--ink);background:white;border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 8px 28px rgba(20,35,65,.035);transition:border-color .18s,transform .18s,box-shadow .18s}.resource:hover{border-color:#a5b7ff;transform:translateY(-2px);box-shadow:0 10px 24px #1b34700c}.resource .copy{flex:1;min-width:0}.resource p{color:var(--muted);font-size:14px;margin-top:4px}.resource .arrow{color:var(--accent);font-size:20px;line-height:1.4;flex:none}.resource:last-child{grid-column:1/-1}.about{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:20px}.about p{color:var(--muted);margin-top:6px;max-width:620px}.about a{font-size:14px;font-weight:700;white-space:nowrap}.about a:hover,.footer a:hover{text-decoration:underline}.footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px}.footer-inner{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding-block:24px 32px}.footer p{margin-top:5px}.footer-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px 15px}.footer-links a{color:var(--muted)}.footer-brand{font-weight:800;letter-spacing:.16em;color:var(--ink)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;gap:15px;padding-block:36px 38px}.hero-art{min-height:0}.hero-art svg{max-width:240px}.nav-links{gap:13px}.nav-right{gap:12px}.footer-inner{flex-direction:column}.footer-links{justify-content:flex-start}.about{align-items:flex-start;flex-direction:column;gap:10px}}
+    @media(max-width:520px){.wrap{padding-inline:16px}.nav{flex-wrap:wrap;min-height:auto;padding-block:14px;gap:10px}.nav-right{display:contents}.nav-links{order:3;width:100%;justify-content:flex-start;gap:18px}.nav-links a{font-size:13px}.brand{font-size:14px}.hero{padding-block:34px 25px}.hero h1{font-size:40px}.hero p{font-size:16px}.hero-art svg{max-width:210px}.resource-grid{grid-template-columns:1fr}.resource{padding:16px}.resource:last-child{grid-column:auto}.card{border-radius:12px}.games-panel{padding:15px;align-items:flex-start}.actions{gap:8px}.btn{padding:10px 14px}.resource-section{margin-top:26px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.resource{transition:none}.resource:hover{transform:none}}
+  </style>
+</head>
+<body>
+  <!-- Shared icon definitions; no external assets or libraries required. -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position:absolute;overflow:hidden"><defs>
+    <symbol id="game" viewBox="0 0 24 24"><path d="M6.5 7h11c2.3 0 3.2 1.6 3.6 3.7l1 5.2a2.5 2.5 0 0 1-4.2 2.3l-3.3-3.1H9.4l-3.3 3.1a2.5 2.5 0 0 1-4.2-2.3l1-5.2C3.3 8.6 4.2 7 6.5 7Z"/><path d="M7.5 9.5v5m-2.5-2.5h5m6-1h.01m2.5 2.5h.01"/></symbol>
+    <symbol id="help" viewBox="0 0 24 24"><path d="M3 13v-1a9 9 0 0 1 18 0v4a4 4 0 0 1-4 4h-4M3 13a2 2 0 0 1 2-2h2v7H5a2 2 0 0 1-2-2Zm18 0a2 2 0 0 0-2-2h-2v7h2a2 2 0 0 0 2-2Z"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Zm0 0v6h6M8 13h8m-8 4h8"/></symbol>
+    <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  </defs></svg>
+  <header class="top">
+    <div class="wrap">
+      <nav class="nav" aria-label="Main navigation" data-aria-en="Main navigation" data-aria-tr="Ana menü">
+        <a class="brand" href="./" aria-label="Vludox">VLUDOX</a>
+        <div class="nav-right">
+          <div class="nav-links">
+            <a href="#games" data-en="Games" data-tr="Oyunlar">Games</a>
+            <a href="#resources" data-en="Player resources" data-tr="Oyuncu rehberi">Player resources</a>
+            <a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a>
+          </div>
+          <div class="languages" role="group" aria-label="Language / Dil">
+            <button type="button" lang="en" data-lang="en" aria-pressed="true" aria-label="English">EN</button>
+            <button type="button" lang="tr" data-lang="tr" aria-pressed="false" aria-label="Türkçe">TR</button>
+          </div>
+        </div>
+      </nav>
+      <div class="hero">
+        <div>
+          <span class="eyebrow" data-en="Mobile game publishing" data-tr="Mobil oyun yayıncılığı">Mobile game publishing</span>
+          <h1 data-en="A new world of play." data-tr="Oyunun yeni dünyası.">A new world of play.</h1>
+          <p data-en="Welcome to Vludox, the mobile game publishing brand of Varol Company. Your destination for games, player support and everything you need to know about Vludox." data-tr="Varol Company'nin mobil oyun yayıncılığı markası Vludox'a hoş geldiniz. Oyunlarımıza, oyuncu desteğine ve Vludox hakkında ihtiyaç duyduğunuz bilgilere buradan ulaşabilirsiniz.">Welcome to Vludox, the mobile game publishing brand of Varol Company. Your destination for games, player support and everything you need to know about Vludox.</p>
+          <div class="actions">
+            <a class="btn primary" href="#games" data-en="Explore games →" data-tr="Oyunları keşfet →">Explore games →</a>
+            <a class="btn secondary" href="support.html" data-en="Player support" data-tr="Oyuncu desteği">Player support</a>
+          </div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 340 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="170" cy="125" r="106" stroke="#6d8bff" stroke-opacity=".24" stroke-dasharray="4 8"/>
+            <circle cx="170" cy="125" r="83" stroke="#6d8bff" stroke-opacity=".17"/>
+            <rect x="53" y="43" width="11" height="11" rx="3" transform="rotate(18 53 43)" fill="#829cff" opacity=".65"/>
+            <path d="M281 49v18m-9-9h18M44 174v14m-7-7h14" stroke="#95acff" stroke-width="2.5" stroke-linecap="round" opacity=".75"/>
+            <circle cx="279" cy="193" r="5" fill="#829cff" opacity=".8"/>
+            <path d="M105 83h130c25 0 39 20 45 46l11 43c5 22-18 36-34 21l-38-35h-98l-38 35c-16 15-39 1-34-21l11-43c6-26 20-46 45-46Z" fill="#23365f" stroke="#7897ff" stroke-width="2.5"/>
+            <path d="M105 88h130c19 0 32 15 37 33" stroke="#b9c7ff" stroke-opacity=".35" stroke-width="2" stroke-linecap="round"/>
+            <rect x="102" y="105" width="12" height="40" rx="4" fill="#b9c7ff"/><rect x="88" y="119" width="40" height="12" rx="4" fill="#b9c7ff"/>
+            <circle cx="237" cy="109" r="7" fill="#b9c7ff"/><circle cx="251" cy="123" r="7" fill="#6387ff"/><circle cx="223" cy="123" r="7" fill="#6387ff"/><circle cx="237" cy="137" r="7" fill="#b9c7ff"/>
+            <rect x="151" y="121" width="13" height="4" rx="2" fill="#8196cf"/><rect x="176" y="121" width="13" height="4" rx="2" fill="#8196cf"/>
+            <path d="m164 97 6 7 6-7" stroke="#b9c7ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="card" id="games" aria-labelledby="games-heading">
+      <div class="section-head">
+        <div class="section-label" data-en="Discover" data-tr="Keşfet">Discover</div>
+        <h2 id="games-heading" data-en="Our games" data-tr="Oyunlarımız">Our games</h2>
+        <p data-en="The home of mobile games published under the Vludox brand." data-tr="Vludox markası altında yayınlanan mobil oyunların buluşma noktası.">The home of mobile games published under the Vludox brand.</p>
+      </div>
+      <!-- Replace this panel with real game cards and verified store links when available. -->
+      <div class="games-panel">
+        <span class="icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#game"/></svg></span>
+        <div><h3 data-en="Game catalog" data-tr="Oyun kataloğu">Game catalog</h3><p data-en="Game details and download links will be added to this page as they become available." data-tr="Oyun bilgileri ve indirme bağlantıları hazır oldukça bu sayfaya eklenecektir.">Game details and download links will be added to this page as they become available.</p></div>
+      </div>
+    </section>
+    <section class="resource-section" id="resources" aria-labelledby="resources-heading">
+      <div class="section-head">
+        <div class="section-label" data-en="Player center" data-tr="Oyuncu merkezi">Player center</div>
+        <h2 id="resources-heading" data-en="Support & information" data-tr="Destek ve bilgilendirme">Support &amp; information</h2>
+        <p data-en="Find help with your games, learn about your rights and access official Vludox policies." data-tr="Oyunlarınızla ilgili yardım alın, haklarınızı öğrenin ve Vludox'un resmi politikalarına ulaşın.">Find help with your games, learn about your rights and access official Vludox policies.</p>
+      </div>
+      <div class="resource-grid">
+        <a class="resource" href="support.html"><span class="icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#help"/></svg></span><div class="copy"><h3 data-en="Player Support" data-tr="Oyuncu Desteği">Player Support</h3><p data-en="Get help with gameplay, technical problems and other game-related questions." data-tr="Oynanış, teknik sorunlar ve oyunlarla ilgili diğer konularda yardım alın.">Get help with gameplay, technical problems and other game-related questions.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="resource" href="vludox-universal-privacy-policy.html"><span class="icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#shield"/></svg></span><div class="copy"><h3 data-en="Privacy Policy" data-tr="Gizlilik Politikası">Privacy Policy</h3><p data-en="Understand how information is handled in Vludox games." data-tr="Vludox oyunlarında bilgilerinizin nasıl işlendiğini öğrenin.">Understand how information is handled in Vludox games.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="resource" href="terms-of-service.html"><span class="icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#doc"/></svg></span><div class="copy"><h3 data-en="Terms of Service" data-tr="Kullanım Şartları">Terms of Service</h3><p data-en="Read the terms that govern the use of our games and related services." data-tr="Oyunlarımızın ve ilgili hizmetlerin kullanımına ilişkin şartları inceleyin.">Read the terms that govern the use of our games and related services.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="resource" href="data-deletion.html"><span class="icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#trash"/></svg></span><div class="copy"><h3 data-en="Data Deletion" data-tr="Veri Silme">Data Deletion</h3><p data-en="Learn how to request deletion of personal data associated with our games." data-tr="Oyunlarımızla ilişkili kişisel verilerinizin silinmesini nasıl talep edeceğinizi öğrenin.">Learn how to request deletion of personal data associated with our games.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="resource" href="contact.html"><span class="icon" aria-hidden="true"><svg fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><use href="#mail"/></svg></span><div class="copy"><h3 data-en="Contact Us" data-tr="İletişim">Contact Us</h3><p data-en="Reach the Vludox team for general inquiries, business opportunities and other matters." data-tr="Genel sorularınız, iş birliği fırsatları ve diğer konular için Vludox ekibine ulaşın.">Reach the Vludox team for general inquiries, business opportunities and other matters.</p></div><span class="arrow" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="card about" aria-labelledby="about-heading"><div><div class="section-label" data-en="About" data-tr="Hakkımızda">About</div><h2 id="about-heading" data-en="About Vludox" data-tr="Vludox Hakkında">About Vludox</h2><p data-en="Vludox is the game publishing brand of Varol Company Teknoloji İnovasyon Danışmanlık A.Ş." data-tr="Vludox, Varol Company Teknoloji İnovasyon Danışmanlık A.Ş.'nin oyun yayıncılığı markasıdır.">Vludox is the game publishing brand of Varol Company Teknoloji İnovasyon Danışmanlık A.Ş.</p></div><a href="mailto:info@vludox.com">info@vludox.com</a></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><div><div class="footer-brand">VLUDOX</div><p>© <span id="year">2026</span> Varol Company. <span data-en="All rights reserved." data-tr="Tüm hakları saklıdır.">All rights reserved.</span></p></div><nav class="footer-links" aria-label="Footer navigation" data-aria-en="Footer navigation" data-aria-tr="Alt menü"><a href="support.html" data-en="Support" data-tr="Destek">Support</a><a href="vludox-universal-privacy-policy.html" data-en="Privacy" data-tr="Gizlilik">Privacy</a><a href="terms-of-service.html" data-en="Terms" data-tr="Şartlar">Terms</a><a href="data-deletion.html" data-en="Data deletion" data-tr="Veri silme">Data deletion</a><a href="contact.html" data-en="Contact" data-tr="İletişim">Contact</a></nav></div></footer>
+  <script>
+    (function(){
+      const buttons=document.querySelectorAll('[data-lang]');
+      function setLanguage(lang){
+        lang=lang==='tr'?'tr':'en';
+        document.documentElement.lang=lang;
+        document.title=lang==='tr'?'Vludox | Mobil Oyunlar':'Vludox | Mobile Games';
+        document.querySelectorAll('[data-en][data-tr]').forEach(el=>{el.textContent=el.getAttribute('data-'+lang);});
+        document.querySelectorAll('[data-aria-en][data-aria-tr]').forEach(el=>{el.setAttribute('aria-label',el.getAttribute('data-aria-'+lang));});
+        buttons.forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.lang===lang)));
+        try{localStorage.setItem('vludox-language',lang);}catch(e){}
+      }
+      buttons.forEach(btn=>btn.addEventListener('click',()=>setLanguage(btn.dataset.lang)));
+      let lang='en';
+      try{const saved=localStorage.getItem('vludox-language');if(saved==='tr'||saved==='en')lang=saved;}catch(e){}
+      setLanguage(lang);
+      document.getElementById('year').textContent=new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
